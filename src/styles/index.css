@@ -1,0 +1,54 @@
+@import './tailwind.css';
+/* Fonts: include Noto Serif for headings and Mouse Memoirs for decorative quotes */
+@import url('https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;600&family=Archivo:wght@300;400;500&family=Noto+Serif:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Mouse+Memoirs&display=swap');
+
+body {
+  font-family: 'Host Grotesk', 'Archivo', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  color-scheme: light;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(229, 208, 161, 0.35);
+  /* global-4 tint */
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Utility classes for preventing horizontal overflow */
+.no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer and Edge */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Opera */
+}
+
+/* Global container styles to prevent horizontal overflow */
+.container-safe {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
